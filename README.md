@@ -48,6 +48,7 @@ I build software and hardware projects across embedded systems, desktop applicat
 <a href="https://www.hackerearth.com/@ardasaplioglu37/"><img src="https://img.shields.io/badge/HackerEarth-2C3454?logo=hackerearth&logoColor=white" alt="HackerEarth" /></a>
 <a href="https://devpost.com/ardasaplioglu37"><img src="https://img.shields.io/badge/Devpost-003E54?logo=devpost&logoColor=white" alt="Devpost" /></a>
 <a href="https://x.com/ASaplioglu"><img src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white" alt="X" /></a>
+<a href="https://huggingface.co/sarimsak37"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 <a href="https://lnk.bio/ardas"><img src="https://img.shields.io/badge/All%20links-lnk.bio-111827?logo=linktree&logoColor=white" alt="All links" /></a>
 <br>
 Thanks for stopping by.
